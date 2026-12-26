@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="230" viewBox="0 0 640 230" role="img" aria-labelledby="title">
+<title id="title">Katyayan Sharma | Platform and Data Infrastructure Engineer</title>
+<defs>
+<linearGradient id="bg"><stop stop-color="#050b14"/><stop offset="1" stop-color="#101e2d"/></linearGradient>
+<pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#9bcaff" opacity=".25"/></pattern>
+<linearGradient id="lid" x2="1" y2="1"><stop stop-color="#296494"/><stop offset="1" stop-color="#112944"/></linearGradient>
+</defs>
+<rect width="640" height="230" rx="18" fill="url(#bg)"/>
+<rect x="390" width="250" height="230" fill="url(#grid)"/>
+<g font-family="DejaVu Sans, sans-serif">
+<text x="26" y="48" font-family="monospace" font-size="17" letter-spacing="3" fill="#55e0d0">KS / PLATFORM.OS</text>
+<text x="24" y="110" font-size="41" font-weight="700" letter-spacing="-2" fill="#e9f3fa">Katyayan Sharma</text>
+<text x="26" y="158" font-size="26" fill="#b4cbdc">Platform &amp; Data<tspan x="26" dy="33">Infrastructure Engineer</tspan></text>
+</g>
+<g transform="translate(1 35) scale(.62)"><g fill="none" stroke="#5cc7dd" stroke-width="2"><path d="M692 69h40l90 45M650 183h60l86-43M939 115l55-28v-39M912 179l68 34h30"/><g fill="#6df7d6"><circle cx="692" cy="69" r="4"/><circle cx="650" cy="183" r="4"/><circle cx="994" cy="48" r="4"/><circle cx="1010" cy="213" r="4"/></g></g>
+<g transform="translate(852 99)" stroke="#7999ff" stroke-width="2" stroke-linejoin="round">
+<path d="M-103 52v22L0 126l103-52V52" fill="#081c35"/>
+<path d="M0 104v22M-103 52L0 0l103 52L0 104Z" fill="url(#lid)"/>
+<path d="M-87 71l19 10m8 4 7 4M59 85l26-13" stroke-width="4"/>
+</g><g transform="translate(852 61)" stroke="#6ec6ff" stroke-width="2" stroke-linejoin="round">
+<path d="M-103 52v22L0 126l103-52V52" fill="#081c35"/>
+<path d="M0 104v22M-103 52L0 0l103 52L0 104Z" fill="url(#lid)"/>
+<path d="M-87 71l19 10m8 4 7 4M59 85l26-13" stroke-width="4"/>
+</g><g transform="translate(852 23)" stroke="#74ffe0" stroke-width="2" stroke-linejoin="round">
+<path d="M-103 52v22L0 126l103-52V52" fill="#081c35"/>
+<path d="M0 104v22M-103 52L0 0l103 52L0 104Z" fill="url(#lid)"/>
+<path d="M-87 71l19 10m8 4 7 4M59 85l26-13" stroke-width="4"/>
+</g>
+<path d="M817 75l35-18 35 18-35 18Z" fill="#55e0d0"/><path d="M802 75l50-25 50 25-50 25Z" stroke="#55e0d0" fill="none"/>
+</g></svg>
