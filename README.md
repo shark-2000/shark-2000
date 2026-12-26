@@ -8,7 +8,7 @@
 <p align="center">
   <a href="https://katyayansharma.in/"><strong>Portfolio</strong></a> &nbsp; · &nbsp;
   <a href="https://katyayansharma.in/Katyayan_Sharma_Resume_latest.pdf">Résumé (PDF)</a> &nbsp; · &nbsp;
-  <a href="https://katyayansharma.in/consulting/#enquiry">Get in touch</a>
+  <a href="https://katyayansharma.in/#consulting">Consulting</a>
 </p>
 
 At work, I keep analytics platforms running for thousands of people. At home, I run Kubernetes on a Raspberry Pi built into a keyboard. In both places, I look for the manual fix I can automate before I have to do it again.
